@@ -6,6 +6,6 @@
 
 [PCA on correlation or covariance?](https://stats.stackexchange.com/questions/53/pca-on-correlation-or-covariance)
 
-[Understanding Neural ODE's](https://jontysinai.github.io/jekyll/update/2019/01/18/understanding-neural-odes.html)
+[Understanding Neural ODEs](https://jontysinai.github.io/jekyll/update/2019/01/18/understanding-neural-odes.html)
 
 [A Gentle Introduction to Sparse Matrices for Machine Learning](https://machinelearningmastery.com/sparse-matrices-for-machine-learning/)
