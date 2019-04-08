@@ -1,3 +1,5 @@
+[Paper Summary: Neural Ordinary Differential Equations](https://towardsdatascience.com/paper-summary-neural-ordinary-differential-equations-37c4e52df128)
+
 [貌离神合的RNN与ODE：花式RNN简介](https://www.jiqizhixin.com/articles/2018-06-29-3)
 
 [GitHub 漫游指南](https://github.phodal.com/)
