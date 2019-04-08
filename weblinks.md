@@ -1,3 +1,5 @@
+[keras学习资料](https://www.jianshu.com/p/1ccd4cc45597)
+
 [Paper Summary: Neural Ordinary Differential Equations](https://towardsdatascience.com/paper-summary-neural-ordinary-differential-equations-37c4e52df128)
 
 [貌离神合的RNN与ODE：花式RNN简介](https://www.jiqizhixin.com/articles/2018-06-29-3)
