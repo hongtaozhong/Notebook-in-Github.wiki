@@ -1,3 +1,5 @@
+[貌离神合的RNN与ODE：花式RNN简介](https://www.jiqizhixin.com/articles/2018-06-29-3)
+
 [GitHub 漫游指南](https://github.phodal.com/)
 
 [Coupled spring-mass system](https://scipy-cookbook.readthedocs.io/items/CoupledSpringMassSystem.html)
