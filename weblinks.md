@@ -1,3 +1,5 @@
+[不再写 for (Python)](https://toutiao.io/posts/sxwjtq/preview)
+
 [Deep Learning Book](https://www.deeplearningbook.org/)
 
 [keras学习资料](https://www.jianshu.com/p/1ccd4cc45597)
