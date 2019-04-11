@@ -1,3 +1,15 @@
+[pandas.DataFrame.fillna](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.fillna.html#pandas.DataFrame.fillna)
+
+[not i for i in list] flip bool
+
+element in List
+
+[df.sample()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.sample.html)
+
+[python下的日期与时间](https://blog.csdn.net/hhtnan/article/details/84314296)
+
+[If all Elements in List are Same](https://www.csestack.org/python-check-if-all-elements-in-list-are-same/)
+
 [numpy.exp](https://docs.scipy.org/doc/numpy/reference/generated/numpy.exp.html)
 
 [np_c()](https://blog.csdn.net/accumulate_zhang/article/details/78452374)
