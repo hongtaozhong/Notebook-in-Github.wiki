@@ -1,4 +1,12 @@
-[不再写 for (Python)](https://toutiao.io/posts/sxwjtq/preview)
+[Evaluation measures of goodness or validity of clustering (without having truth labels)](https://stats.stackexchange.com/questions/21807/evaluation-measures-of-goodness-or-validity-of-clustering-without-having-truth)
+
+[Silhouette (clustering)](https://en.wikipedia.org/wiki/Silhouette_%28clustering%29)
+
+[Scale, Standardize, or Normalize with Scikit-Learn](https://towardsdatascience.com/scale-standardize-or-normalize-with-scikit-learn-6ccc7d176a02)
+
+[Encode Categorical Data for Machine Learning](https://towardsdatascience.com/smarter-ways-to-encode-categorical-data-for-machine-learning-part-1-of-3-6dca2f71b159)
+
+[不再用for语句 (Python)](https://toutiao.io/posts/sxwjtq/preview)
 
 [Deep Learning Book](https://www.deeplearningbook.org/)
 
