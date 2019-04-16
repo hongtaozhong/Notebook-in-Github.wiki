@@ -1,3 +1,9 @@
+[python 两个list 求交集，并集，差集](https://blog.csdn.net/bitcarmanlee/article/details/51622263)
+
+np.zeros_like
+
+[seaborn.heatmap](https://seaborn.pydata.org/generated/seaborn.heatmap.html)
+
 [pandas.DataFrame.fillna](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.fillna.html#pandas.DataFrame.fillna)
 
 [not i for i in list] flip bool
