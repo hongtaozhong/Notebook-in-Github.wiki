@@ -27,3 +27,5 @@
 [Understanding Neural ODEs](https://jontysinai.github.io/jekyll/update/2019/01/18/understanding-neural-odes.html)
 
 [A Gentle Introduction to Sparse Matrices for Machine Learning](https://machinelearningmastery.com/sparse-matrices-for-machine-learning/)
+
+[anaconda env ex/import](https://blog.csdn.net/enter89/article/details/86507366)
