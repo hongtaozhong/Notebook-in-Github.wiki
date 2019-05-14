@@ -29,3 +29,5 @@
 [A Gentle Introduction to Sparse Matrices for Machine Learning](https://machinelearningmastery.com/sparse-matrices-for-machine-learning/)
 
 [anaconda env ex/import](https://blog.csdn.net/enter89/article/details/86507366)
+
+[30 Bash Script Examples](https://linuxhint.com/30_bash_script_examples/#t3)
